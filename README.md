@@ -24,6 +24,6 @@ This project:
 ### 4. Period Optimization
 - Scans a range of trial periods around an initial estimate
 - Selects the period that minimizes the Full Width at Half Maximum (FWHM)
-### 5. Visualization
+## 5. Visualization
 - Generates plots of folded pulse profiles
 - Compares initial and optimized results
